@@ -174,8 +174,16 @@ shipping the source.
 
 **4 dashboards** — NZC Audit, NZC Data Quality, NZC Emissions Coverage and NZC Scope 3. NZC Audit has a
 **Reporting Year** filter across the top, so an admin can audit one disclosure year at a
-time; the year list is 2023–2026 and is a one-minute edit in the dashboard builder. Every
-component opens its report, and every report is editable inline where the record exists.
+time. The list runs 2015–2040: 2040 is the last value Net Zero Cloud's Reporting Year
+picklist allows, so it needs no yearly upkeep. Every component opens its report, and every
+report is editable inline where the record exists.
+
+**If you installed package 1.0.0 or deployed the source before December 2026**, the Reporting
+Year filter shows *No chart data* for every year, and a package upgrade won't change an
+installed dashboard. Fix it in the org: open **NZC Audit**, click **Edit**, confirm, click
+**Save**, then **Done**. Saving in the builder rewrites the filter in the form Salesforce
+matches (and turns the dashboard into a Lightning dashboard). To add years beyond 2026, click
+the filter's pencil → **Add Filter Value** before you save.
 
 The dashboards **run as the admin who deployed or installed them**. Everyone with access to the
 folder sees the same totals, computed at that admin's visibility; opening a component's report

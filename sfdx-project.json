@@ -4,8 +4,9 @@
       "path": "force-app",
       "default": true,
       "package": "NZC Reports and Dashboards",
-      "versionName": "ver 1.0",
-      "versionNumber": "1.0.0.NEXT",
+      "versionName": "ver 1.1",
+      "versionNumber": "1.1.0.NEXT",
+      "ancestorVersion": "HIGHEST",
       "versionDescription": "22 custom report types, 32 reports, 4 dashboards and 6 list views for Salesforce Net Zero Cloud. Declarative only: no Apex, no Lightning components, no callouts.",
       "definitionFile": "config/project-scratch-def.json"
     }

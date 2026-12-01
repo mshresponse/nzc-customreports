@@ -166,7 +166,7 @@ groups by the parent's name, which is what you want for one-row-per-asset.
 <dashboardFilters>
     <dashboardFilterOptions>
         <operator>equals</operator>
-        <values>2025</values>
+        <values>26</values>
     </dashboardFilterOptions>
     <name>Reporting Year</name>
 </dashboardFilters>
@@ -181,8 +181,18 @@ report types can share one picker:
 </dashboardFilterColumns>
 ```
 
-The options are literal values, so the year list is hard-coded. Editing it in the dashboard
-builder is faster than editing the XML.
+**On the `ReportingYear` picklist, a filter option's `<values>` is the value's position in
+the picklist, not its label.** It is a restricted picklist running 2000–2040 on both footprint
+objects, so 2000 is `1`, 2025 is `26` and 2040 is `41`. Write `<values>2025</values>` and the
+deploy succeeds, the dropdown even reads "equals 2025", and every component shows *No chart
+data* because nothing matches. That is how NZC Audit shipped in 1.0.0. The dashboard builder
+writes positions, which is the way to check: save the dashboard once in Lightning, retrieve it
+and read the numbers.
+
+The year list is hard-coded, and a picklist has no relative "this year" option. NZC Audit lists
+2015–2040 (`16` to `41`), which runs to the end of the picklist and stays under the 50-option
+cap on a dashboard filter. Editing the list in the dashboard builder is safer than editing the
+XML.
 
 ## Fuel never shares an axis
 

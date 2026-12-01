@@ -10,8 +10,8 @@ Analytics, no Einstein, no code, no custom objects or fields. API 67.0.
 Two ways to get it, and you should **pick one**: install the free managed package (namespace
 `evirt`, version 1.0.0, from Salesforce's own installer), or deploy the source from this
 repository. Both ship the same components under the same `NZC:` labels, so an org with both has
-two of every report type, report, dashboard and list view. The AgentExchange listing is pending
-security review; the install link works regardless. See
+two of every report type, report, dashboard and list view. The package passed Salesforce's
+security review and is listed free on [AgentExchange](https://appexchange.salesforce.com/appxListingDetail?listingId=4ee17fa5-6066-425d-8849-488fe1477f20). See
 [Managed package or source deploy](#managed-package-or-source-deploy).
 
 On the name: the product launched as Sustainability Cloud, became Net Zero Cloud in 2022 and
@@ -64,7 +64,8 @@ do **not** have these — see [Orgs that work](#orgs-that-work).
 
 **2. Install the package, or deploy the source.**
 
-Managed package 1.0.0 (namespace `evirt`), Salesforce's own installer, no installation key:
+Managed package 1.0.0 (namespace `evirt`), no installation key. Get It Now on the
+[AgentExchange listing](https://appexchange.salesforce.com/appxListingDetail?listingId=4ee17fa5-6066-425d-8849-488fe1477f20), or use Salesforce's own installer:
 
 - Production or Developer Edition: <https://login.salesforce.com/packaging/installPackage.apexp?p0=04thm000003NZY1AAO>
 - Sandbox: <https://test.salesforce.com/packaging/installPackage.apexp?p0=04thm000003NZY1AAO>
@@ -301,7 +302,8 @@ Pick one route per org. Both ship the same 22 report types, 32 reports, 4 dashbo
 views under the same `NZC:` labels. The package's API names carry the `evirt__` prefix, so the
 two don't collide, but an org with both has two of everything and users can't tell them apart by
 name. Managed package 1.0.0 was released on 2026-10-16 and installs from the links in
-[Setup](#setup--4-steps); its AgentExchange listing is pending security review.
+[Setup](#setup--4-steps). It passed AgentExchange security review on 2026-11-30 and is listed
+free on [AgentExchange](https://appexchange.salesforce.com/appxListingDetail?listingId=4ee17fa5-6066-425d-8849-488fe1477f20).
 
 **What the source deploy does**
 

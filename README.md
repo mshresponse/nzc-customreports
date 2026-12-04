@@ -8,7 +8,7 @@ Cloud** (now sold as Agentforce Net Zero), using core Lightning reporting only. 
 Analytics, no Einstein, no code, no custom objects or fields. API 67.0.
 
 Two ways to get it, and you should **pick one**: install the free managed package (namespace
-`evirt`, version 1.0.0, from Salesforce's own installer), or deploy the source from this
+`evirt`, version 1.1.0, from Salesforce's own installer), or deploy the source from this
 repository. Both ship the same components under the same `NZC:` labels, so an org with both has
 two of every report type, report, dashboard and list view. The package passed Salesforce's
 security review and is listed free on [AgentExchange](https://appexchange.salesforce.com/appxListingDetail?listingId=4ee17fa5-6066-425d-8849-488fe1477f20). See
@@ -67,13 +67,13 @@ do **not** have these — see [Orgs that work](#orgs-that-work).
 Managed package 1.0.0 (namespace `evirt`), no installation key. Get It Now on the
 [AgentExchange listing](https://appexchange.salesforce.com/appxListingDetail?listingId=4ee17fa5-6066-425d-8849-488fe1477f20), or use Salesforce's own installer:
 
-- Production or Developer Edition: <https://login.salesforce.com/packaging/installPackage.apexp?p0=04thm000003NZY1AAO>
-- Sandbox: <https://test.salesforce.com/packaging/installPackage.apexp?p0=04thm000003NZY1AAO>
+- Production or Developer Edition: <https://login.salesforce.com/packaging/installPackage.apexp?p0=04thm000004N9I1AAK>
+- Sandbox: <https://test.salesforce.com/packaging/installPackage.apexp?p0=04thm000004N9I1AAK>
 
 Or with the CLI:
 
 ```bash
-sf package install --package 04thm000003NZY1AAO --target-org <alias> --wait 20 --no-prompt
+sf package install --package 04thm000004N9I1AAK --target-org <alias> --wait 20 --no-prompt
 ```
 
 Or deploy the source instead, not as well (see
@@ -175,8 +175,16 @@ shipping the source.
 
 **4 dashboards** — NZC Audit, NZC Data Quality, NZC Emissions Coverage and NZC Scope 3. NZC Audit has a
 **Reporting Year** filter across the top, so an admin can audit one disclosure year at a
-time; the year list is 2023–2026 and is a one-minute edit in the dashboard builder. Every
-component opens its report, and every report is editable inline where the record exists.
+time. The list runs 2015–2040: 2040 is the last value Net Zero Cloud's Reporting Year
+picklist allows, so it needs no yearly upkeep. Every component opens its report, and every
+report is editable inline where the record exists.
+
+**If you installed package 1.0.0 or deployed the source before December 2026**, the Reporting
+Year filter shows *No chart data* for every year, and a package upgrade won't change an
+installed dashboard. Fix it in the org: open **NZC Audit**, click **Edit**, confirm, click
+**Save**, then **Done**. Saving in the builder rewrites the filter in the form Salesforce
+matches (and turns the dashboard into a Lightning dashboard). To add years beyond 2026, click
+the filter's pencil → **Add Filter Value** before you save.
 
 The dashboards **run as the admin who deployed or installed them**. Everyone with access to the
 folder sees the same totals, computed at that admin's visibility; opening a component's report

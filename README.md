@@ -8,7 +8,7 @@ Cloud** (now sold as Agentforce Net Zero), using core Lightning reporting only. 
 Analytics, no Einstein, no code, no custom objects or fields. API 67.0.
 
 Two ways to get it, and you should **pick one**: install the free managed package (namespace
-`evirt`, version 1.0.0, from Salesforce's own installer), or deploy the source from this
+`evirt`, version 1.1.0, from Salesforce's own installer), or deploy the source from this
 repository. Both ship the same components under the same `NZC:` labels, so an org with both has
 two of every report type, report, dashboard and list view. The AgentExchange listing is pending
 security review; the install link works regardless. See
@@ -66,13 +66,13 @@ do **not** have these — see [Orgs that work](#orgs-that-work).
 
 Managed package 1.0.0 (namespace `evirt`), Salesforce's own installer, no installation key:
 
-- Production or Developer Edition: <https://login.salesforce.com/packaging/installPackage.apexp?p0=04thm000003NZY1AAO>
-- Sandbox: <https://test.salesforce.com/packaging/installPackage.apexp?p0=04thm000003NZY1AAO>
+- Production or Developer Edition: <https://login.salesforce.com/packaging/installPackage.apexp?p0=04thm000004N9I1AAK>
+- Sandbox: <https://test.salesforce.com/packaging/installPackage.apexp?p0=04thm000004N9I1AAK>
 
 Or with the CLI:
 
 ```bash
-sf package install --package 04thm000003NZY1AAO --target-org <alias> --wait 20 --no-prompt
+sf package install --package 04thm000004N9I1AAK --target-org <alias> --wait 20 --no-prompt
 ```
 
 Or deploy the source instead, not as well (see

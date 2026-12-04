@@ -64,7 +64,7 @@ do **not** have these — see [Orgs that work](#orgs-that-work).
 
 **2. Install the package, or deploy the source.**
 
-Managed package 1.0.0 (namespace `evirt`), no installation key. Get It Now on the
+Managed package 1.1.0 (namespace `evirt`), no installation key. Get It Now on the
 [AgentExchange listing](https://appexchange.salesforce.com/appxListingDetail?listingId=4ee17fa5-6066-425d-8849-488fe1477f20), or use Salesforce's own installer:
 
 - Production or Developer Edition: <https://login.salesforce.com/packaging/installPackage.apexp?p0=04thm000004N9I1AAK>
@@ -309,9 +309,10 @@ signup — which is where the afternoon goes.
 Pick one route per org. Both ship the same 22 report types, 32 reports, 4 dashboards and 6 list
 views under the same `NZC:` labels. The package's API names carry the `evirt__` prefix, so the
 two don't collide, but an org with both has two of everything and users can't tell them apart by
-name. Managed package 1.0.0 was released on 2026-10-16 and installs from the links in
-[Setup](#setup--4-steps). It passed AgentExchange security review on 2026-11-30 and is listed
-free on [AgentExchange](https://appexchange.salesforce.com/appxListingDetail?listingId=4ee17fa5-6066-425d-8849-488fe1477f20).
+name. Managed package 1.0.0 was released on 2026-10-16 and passed AgentExchange security review
+on 2026-11-30. Version 1.1.0, released on 2026-12-03, fixes the Reporting Year filter on NZC
+Audit; it installs from the links in [Setup](#setup--4-steps) and is listed free on
+[AgentExchange](https://appexchange.salesforce.com/appxListingDetail?listingId=4ee17fa5-6066-425d-8849-488fe1477f20).
 
 **What the source deploy does**
 
